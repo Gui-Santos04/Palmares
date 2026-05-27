@@ -22,8 +22,7 @@
     border-radius: 10%;
     margin-left: 50px;
     margin-top: 20px;
-
-
+    position: fixed;
 }
 
 .menu ul{
@@ -32,16 +31,24 @@
     gap: 300px;
 }
 
-.menu a{
+.menu ul li a{
     text-decoration: none;
     color: #333;
     font-size: 18px;
     transition: 0.3s;
 }
 
-.menu a:hover{
-    color: #000
-    ;
+.menu ul li a::after{
+    content: '';
+    display: block;
+    width: 0;
+    height: 2px;
+    background-color: #333;
+    transition: width 0.3s;
+}
+
+.menu ul li a:hover::after{
+    width: 100%;
 }
 
 .btn_conheca{
@@ -55,4 +62,19 @@
     right: 20px;
     position: absolute;
     cursor: pointer;
+}
+
+.video_principal{
+    
+    margin-top: 80px;
+    width: 100%;
+    height: calc(100vh - 80px);
+    overflow: hidden;
+    position:absolute;
+}
+
+#bg-video{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
 }
