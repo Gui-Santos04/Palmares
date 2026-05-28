@@ -151,12 +151,17 @@ html, body{
     display: flex;
     align-items: center;
     width: 100%;
-    margin-top: 120px;
+    
 }
 
 .sobre_container{
-    width: 50%;
-    padding: 60px;
+    display: flex;
+    width: 80%;
+    padding: 50px;
+    justify-content: center;
+    align-items: center;
+    
+
 }
 
 .sobre_imagem{
@@ -167,6 +172,16 @@ html, body{
 .sobre_imagem img{
     width: 100%;
     height: 100%;
-    object-fit: cover;
     display: block;
+}
+
+.hidden {
+    opacity: 0;
+    transform: translateY(100px);
+    transition: all 1s ease;
+}
+
+.show {
+    opacity: 1;
+    transform: translateY(0);
 }
